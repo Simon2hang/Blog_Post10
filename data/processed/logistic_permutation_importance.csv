@@ -1,0 +1,17 @@
+feature,permuted_auc,importance,display_feature
+qualifying_position,0.7370888468809074,0.13748582230623818,Qualifying Position
+recent_avg_points,0.8580411153119096,0.016533553875235918,Recent Average Points
+constructor_id,0.8628662570888476,0.011708412098297982,Constructor
+constructor_recent_finish,0.86489366729678685,0.009681001890358698,Constructor Recent Finish
+recent_avg_finish,0.8676441398865785,0.006930529300567034,Recent Average Finish
+previous_finish,0.8714587271581605,0.0031159420289850193,Previous Race Finish
+grid_top10,0.8718525519848772,0.002722117202268337,Started in Top 10
+previous_points,0.8720415879017017,0.002533081285443828,Previous Race Points
+missing_qualifying,0.8728662570888474,0.0017084120982981954,Missing Qualifying
+constructor_recent_points,0.8731427221172023,0.0014319470699432069,Constructor Recent Points
+recent_points_rate,0.8732498424700695,0.0013248267170760109,Recent Points Rate
+grid_position,0.8742099873976054,3.646817895401888e-4,Grid Position
+grid_top5,0.8743769691241339,1.977000630116743e-4,Started in Top 5
+circuit_id,0.8744541587901693,1.2051039697624777e-4,Circuit
+quali_grid_change,0.8745746691871455,0,Grid Penalty / Position Change
+recent_dnf_rate,0.874658947700063,-8.427851291747945e-5,Recent DNF Rate
